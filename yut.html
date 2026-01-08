@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <link rel="stylesheet" href="../output.css" />
+<script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    <title>Document</title>
+    
+  </head>
+  <body class="bg-blue-200">
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+</head>
+<body class="bg-gray-200">
+
+  <!-- Header -->
+  <header class="w-full bg-black text-amber-50 fixed top-0 left-0 flex items-center justify-between p-4">
+    
+    <!-- Logo -->
+    <img src="logo.jpg" alt="Logo" class="w-20 h-auto" />
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex space-x-4 font-light">
+      <a href="yut.html" class="text-xl hover:bg-green-500 rounded px-2 duration-300">Home</a>
+      <a href="contact.html" class="text-xl hover:bg-green-500 rounded px-2 duration-300">Contact</a>
+      
+      <!-- Dropdown -->
+      <div class="relative group">
+        <button class="px-2 py-0 bg-black">Service</button>
+        <ul class="absolute hidden group-hover:block bg-black mt-2 space-y-2 py-2">
+          <li><a href="yut.html" class="hover:bg-green-300 px-4 py-2 block">Vehicles</a></li>
+          <li><a href="contact.html" class="hover:bg-green-300 px-4 py-2 block">Interiors</a></li>
+          <li><a href="product.html" class="hover:bg-green-300 px-4 py-2 block">Products Designed</a></li>
+        </ul>
+      </div>
+
+      <a href="about.html" class="text-xl hover:bg-green-500 rounded px-2 duration-300">About</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="btn" class="md:hidden text-2xl">
+      <i class="fa-solid fa-list"></i>
+    </button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="navbtn" class="hidden flex flex-col md:hidden items-center space-y-4 pt-20 pb-5 bg-black text-white">
+    <a href="yut.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">Home</a>
+    <a href="contact.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">Contact</a>
+    <a href="about.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">About</a>
+
+    <!-- Mobile Dropdown -->
+    <div class="relative group">
+      <button class="px-4 py-2 text-xl bg-black">Service</button>
+      <ul class="absolute hidden group-hover:block bg-black mt-2 space-y-2 py-2">
+        <li><a href="yut.html" class="hover:bg-green-300 px-4 py-2 block">Vehicles</a></li>
+        <li><a href="contact.html" class="hover:bg-green-300 px-4 py-2 block">Interiors</a></li>
+        <li><a href="product.html" class="hover:bg-green-300 px-4 py-2 block">Products Designed</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script>
+    const btn = document.getElementById('btn');
+    const navbtn = document.getElementById('navbtn');
+    btn.addEventListener('click', () => {
+      navbtn.classList.toggle('hidden');
+    });
+  </script>
+
+
+
+
+<!-- Mobile Menu -->
+<div id="navbtn" class="hidden flex flex-col md:hidden items-center space-y-5 pb-5 bg-black text-white">
+  <a href="yut.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">Home</a>
+  <a href="contact.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">Contact</a>
+  <a href="about.html" class="text-xl hover:bg-green-400 rounded-full px-4 hover:underline">About</a>
+
+  <!-- Mobile Dropdown -->
+  <div class="relative group">
+    <button class="px-4 py-2 bg-black">Service</button>
+    <ul class="absolute hidden group-hover:block bg-black space-y-4 py-2">
+      <li><a class="hover:bg-green-300 px-4 py-2 block" href="yut.html">Vechicles</a></li>
+      <li><a class="hover:bg-green-300 px-4 py-2 block" href="contact.html">Interiors</a></li>
+      <li><a class="hover:bg-green-300 px-4 py-2 block" href="product.html">Products Designed</a></li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  var btn = document.getElementById('btn');
+  var navbtn = document.getElementById('navbtn');
+  btn.addEventListener('click', () => {
+    navbtn.classList.toggle('hidden');
+  });
+</script>
+
+
+
+
+    <div class="pt-24 px-6">
+      <img src="slide1.jpg" alt="" class="rounded-md" />
+    </div>
+    <div class="mt-6 text-center max-w-2xl mx-auto font-light md:text-sm">
+      <p>
+        We innovate, design and build things around us. </p>
+        <p>
+        We are catalysts whohelp our clients to become the flagbearer in their respective industry</p>
+       <p> through our strategic approach.
+      </p>
+      <button
+        class="pt-0 mt-5 bg-black text-amber-50 items-center w-60 rounded-2xl text-2xl font-light"
+      >
+        ABOUT
+      </button>
+    </div>
+
+    <div class="mt-5 px-6">
+      <img src="slidde.jpg" alt="" class="rounded-md" />
+    </div>
+    <div class="flex justify-center mt-5 px-6">
+      <video
+        autoplay=""
+        loop=""
+        muted=""
+        plays-inline=""
+        id="back-video"
+        class="w-250 rounded-md shadow"
+      >
+        <source src="clip1.mp4" type="video/mp4" />
+      </video>
+    </div>
+ <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6 px-7">
+  <div class="bg-white rounded-3xl h-[300px] w-full flex justify-center items-center">
+    <img src="pic3.jpg" alt="" class="w-[200px] h-[200px] rounded-3xl object-cover" />
+  </div>
+  <div class="bg-white rounded-3xl h-[300px] w-full flex justify-center items-center">
+    <img src="pic2.jpg" alt="" class="w-[200px] h-[200px] rounded-3xl object-cover" />
+  </div>
+</div>
+
+
+
+    </div>
+
+    <div class="flex justify-center mt-10 px-6">
+      <video
+        autoplay=""
+        loop=""
+        muted=""
+        plays-inline=""
+        id="back-video"
+        class="w-250 rounded-3xl shadow"
+      >
+        <source src="clip2.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="mt-15 px-6 md:mx-20">
+        <img src="pic12.jpg" alt="" class="rounded-3xl w-full h-[500px] md:object-cover">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 mt-6 px-7 gap-4">
+        <div class="bg-white px-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+            <img src="pic4.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover ">
+        </div>
+                <div class="bg-white p-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+                    <img src="pic11.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover">
+                </div>
+
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 mt-6 px-7 gap-4">
+        <div class="bg-white px-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+            <img src="pic2.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover ">
+        </div>
+                <div class="bg-white p-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+                    <img src="pic12.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover">
+                </div>
+
+
+    </div>
+
+   <div class="grid grid-cols-1 md:grid-cols-2 mt-6 px-7 gap-4">
+        <div class="bg-white px-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+            <img src="pic6.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover ">
+        </div>
+                <div class="bg-white p-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+                    <img src="pic10.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover">
+                </div>
+
+
+    </div>
+ <div class="grid grid-cols-1 md:grid-cols-2 mt-6 px-7 gap-4">
+        <div class="bg-white px-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+            <img src="pic3.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover ">
+        </div>
+                <div class="bg-white p-15 rounded-3xl h-[400px] w-full flex justify-center items-center ">
+                    <img src="pic7.jpg" alt="" class=" w-[300px] h-[300px] m-10 rounded-3xl object-cover">
+                </div>
+
+
+    </div>
+
+    <footer class="bg-gray-800 text-white py-4 mt-5">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="flex flex-col justify-center items-center mb-4">
+        <span>Contact Us</span>
+        <p class="mt-2">Email:
+        <a href="mailto:info@yourcompany.com" class="text-blue-400 hover:underline">info@yourcompany.com</a>
+        </p>
+        <p>Phone No. :- +91 1234567890</p>
+      </div>
+      <div class="flex flex-col justify-center items-center mb-4">
+        <span class="block">Important Link</span>
+        <p><a href="yut.html">Home</a></p>
+        <p><a href="abo">About</a></p>
+        <p><a href="services.html" class="hover:underline">Services</a></p>
+        <p><a href="#" class="text-blue-400 hover:underline">Privacy Policy</a></p>
+
+        </div>
+        <div class="flex flex-col justify-center items-center mb-4">
+          <span class="block">Address</span>
+          <p class="mt-2">123 Main Street, City, Country</p>
+        </div>
+      </div>
+      <hr>
+
+      <p class="text-center text-xl text-white  mt-4">
+        &copy; 2023 Your Company.Designed By Rudra Maurya
+      </p>
+    </footer>
+  </body>
+</html>
